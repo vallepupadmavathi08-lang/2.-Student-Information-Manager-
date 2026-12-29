@@ -1,0 +1,17 @@
+Enter Student Name: Rahul
+Enter Roll Number: 101
+Enter marks for Subject 1: 85
+Enter marks for Subject 2: 90
+Enter marks for Subject 3: 78
+Enter marks for Subject 4: 88
+Enter marks for Subject 5: 95
+
+===== STUDENT DETAILS =====
+Student Name: Rahul
+Roll Number: 101
+Marks in 5 Subjects:
+Subject 1: 85
+Subject 2: 90
+Subject 3: 78
+Subject 4: 88
+Subject 5: 95
